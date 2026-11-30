@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Contact Warren Nixon for digital design projects, collaborations and web development. Email, GitHub, LinkedIn, or send a message directly.">
+	<title>Contact | Warren Nixon – Computer Science Portfolio</title>
+	<link rel="stylesheet" href="css/style.css">
+	<script src="js/script.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+	<h1 id="main-heading">Warren Nixon</h1>
+	<p class="tagline">Computer Science Student &amp; Designer</p>
+	<button type="button" id="theme-btn" class="btn-toggle">Light Mode</button>
+</header>
+
+<nav aria-label="Main navigation">
+	<button type="button" id="menu-btn" class="hamburger-btn" aria-expanded="false" aria-controls="nav-list">Menu</button>
+	<ul id="nav-list" class="main-nav">
+		<li><a href="index.html">Home</a></li>
+		<li><a href="about.html">About</a></li>
+		<li><a href="projects.html">Projects</a></li>
+		<li><a href="contact.html" aria-current="page">Contact</a></li>
+	</ul>
+</nav>
+
+<main id="main-content">
+	<div class="container">
+		<h2>Ways To Contact Me</h2>
+		<p>I am open to digital design projects, collaborations, and web development.</p>
+
+		<section class="contact-card">
+			<h3>Contact Information</h3>
+			<p>Feel free to contact me via email or connect with me on professional platforms:</p>
+			<ul class="contact-list">
+				<li><strong>Email: </strong><a href="mailto:warrenn@nmsu.edu">warrenn@nmsu.edu</a></li>
+				<li><strong>Location: </strong>Alamogordo, NM</li>
+				<li><strong>LinkedIn: </strong><a href="https://www.linkedin.com/in/warren-nixon-a895aa38a/" target="_blank" rel="noopener">linkedin.com/in/warren-nixon-a895aa38a</a></li>
+				<li><strong>GitHub: </strong><a href="https://github.com/ChickenLegs014" target="_blank" rel="noopener">github.com/ChickenLegs014</a></li>
+			</ul>
+		</section>
+
+		<section class="contact-card contact-form-section">
+			<h3>Send a Direct Message</h3>
+			<div id="form-status" class="status-message" role="status"></div>
+			<form id="contact-form" novalidate>
+				<div class="form-group">
+					<label for="user-name">Full Name <span class="required" aria-hidden="true">*</span></label>
+					<input type="text" id="user-name" name="name" placeholder="e.g. Warren Nixon" autocomplete="name" required aria-describedby="name-error">
+					<small class="error-msg" id="name-error"></small>
+				</div>
+				<div class="form-group">
+					<label for="user-email">Email Address <span class="required" aria-hidden="true">*</span></label>
+					<input type="email" id="user-email" name="email" placeholder="e.g. warrenn@nmsu.edu" autocomplete="email" required aria-describedby="email-error">
+					<small class="error-msg" id="email-error"></small>
+				</div>
+				<div class="form-group">
+					<label for="user-message">Message <span class="required" aria-hidden="true">*</span></label>
+					<textarea id="user-message" name="message" rows="5" placeholder="Write your message here..." required aria-describedby="message-error"></textarea>
+					<small class="error-msg" id="message-error"></small>
+				</div>
+				<button type="submit" id="submit-btn" class="btn-submit">Send message</button>
+			</form>
+		</section>
+	</div>
+</main>
+
+<footer>
+	<div class="footer-content">
+		<p>&copy; 2026 Warren Nixon. All Rights Reserved.</p>
+		<p>Built for my website</p>
+		<ul class="social-links">
+			<li><a href="mailto:warrenn@nmsu.edu">Email</a></li>
+			<li><a href="https://github.com/ChickenLegs014" target="_blank" rel="noopener">GitHub</a></li>
+			<li><a href="https://www.linkedin.com/in/warren-nixon-a895aa38a/" target="_blank" rel="noopener">LinkedIn</a></li>
+		</ul>
+	</div>
+</footer>
+
+</body>
+</html>
